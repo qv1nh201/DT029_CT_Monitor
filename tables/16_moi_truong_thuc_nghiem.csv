@@ -1,7 +1,7 @@
 ﻿Thành phần,Giá trị
 CPU,"Intel, 6 nhân vật lý, 12 luồng"
 RAM,"15,9 GB"
-Hệ điều hành,Windows 11 (bản 10.0.26200)
+Hệ điều hành,Windows 11
 Python,3.13.7
-Thư viện,"21 gói được khóa phiên bản trong requirements-lock.txt, gồm cryptography 50.0.2, requests 2.34.2, Levenshtein 0.27.5, tldextract 5.4.0, psutil 7.2.2, pytest 9.2.0"
+Thư viện,"Tệp requirements-lock.txt hiện khóa phiên bản 31 gói, bao gồm các thư viện phụ thuộc. Các thư viện chính gồm cryptography 50.0.2, requests 2.34.2, Levenshtein 0.27.5, tldextract 5.4.0, psutil 7.2.2 và pytest 9.2.0."
 Cơ sở dữ liệu,SQLite (thư viện chuẩn của Python)
