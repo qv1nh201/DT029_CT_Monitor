@@ -1,85 +1,100 @@
-# DT029: Theo Dõi Certificate Transparency Để Phát Hiện Cấp Nhầm Chứng Thư
+# DT029 • Theo dõi Certificate Transparency để phát hiện cấp nhầm chứng thư
 
-Pipeline đọc CT Log thật (RFC 6962), lọc theo tên miền tổ chức giả lập và phát hiện bất thường: CA ngoài whitelist, SAN sai chính sách, thời hạn quá quy định, tên miền nhái. Hệ thống chỉ phát hiện và cảnh báo, không chặn chứng thư.
+Đồ án cuối kỳ môn **An toàn và bảo mật hệ thống thông tin**  
+Trần Hồ Quang Vinh · Khoa Công nghệ thông tin · Trường Đại học Tài nguyên và Môi trường TP.HCM
 
-Báo cáo đầy đủ: `docs/bao_cao.md`. Tóm tắt đề tài: `tomtat.md`.
+Chương trình đọc nhật ký Certificate Transparency (CT) qua API RFC 6962, lọc chứng thư liên quan đến tên miền của một tổ chức giả lập và lưu cảnh báo vào SQLite. Người dùng có thể nhập dữ liệu mẫu để kiểm tra từng luật hoặc theo dõi các bản ghi mới trên CT Log.
 
-## Cài đặt (Windows, đã kiểm tra với Python 3.13.7)
-```bash
-python -m venv venv
-```
-```bash
-venv\Scripts\activate
-```
-```bash
-pip install -r requirements-lock.txt
-```
-
-Việc cài đặt từ `requirements-lock.txt` vào một môi trường ảo mới đã được kiểm tra ngày 16/11/2026 (73 test đạt).
-
-## Chạy trong container (chưa build thử)
-`Dockerfile` đi kèm dùng image `python:3.13-slim`. Image chưa được build và chạy thử, nên coi đây là điểm khởi đầu.
-```bash
-docker build -t dt029-ct-monitor .
-```
-```bash
-docker run --rm dt029-ct-monitor
-```
-```bash
-docker run --rm dt029-ct-monitor python src/main_pipeline.py --live --no-db --duration 60
-```
-
-## Chạy từ đầu
-Cần mạng cho các bước 1, 4, 5, 6 (khi thu dữ liệu mới), 9 và 10.
-
-| Bước | Lệnh | Đầu ra |
-|---|---|---|
-| 1. Tải danh sách log | `python src/ingest_dataset.py` | `data/log_list.json`, `data/manifest.json` |
-| 2. Kiểm thử | `python -m pytest tests` | 74 test |
-| 3. Demo nhập tay | `python src/main_pipeline.py` | `data/ct_monitoring.db` |
-| 4. Theo dõi thật | `python src/main_pipeline.py --live --duration 60` | Cảnh báo, SQLite, `data/ct_checkpoint.json` |
-| 5. Thu dữ liệu phát triển | `python src/evaluate_precision.py --collect 20000` | `data/eval_corpus.jsonl` |
-| 6. Thí nghiệm | `python src/run_experiments.py` | `data/experiment_results.json`, `runs/` |
-| 7. Khám phá dữ liệu | `python src/eda.py` | `data/eda_results.json` |
-| 8. Tái lập metric của paper | `python src/reproduce_paper.py` | `data/paper_reproduction.json` |
-| 9. Đo hiệu năng | `python src/benchmark.py` | `data/benchmark_results.json`, `runs/` |
-| 9b. Bootstrap ghép cặp (sau bước 6) | `python scripts/paired_bootstrap.py` | `data/bootstrap_results.json` |
-| 10. Vẽ hình cho báo cáo | `python scripts/make_figures.py` | `docs/figures/*.png` |
-| 11. Xuất báo cáo sang Word | `npm install docx@9`, rồi `node scripts/md2docx.js docs/bao_cao.md docs/bao_cao.docx`; mở bằng Word, bấm Ctrl+A rồi F9 để cập nhật mục lục, mục lục bảng, mục lục hình và số Hình/Bảng | `docs/bao_cao.docx` |
-| 10. Kiểm tra chính sách thời hạn | `python scripts/check_validity_policy.py` | `data/validity_policy_check.json` |
-| 11. Đóng gói bài nộp | `python scripts/make_submission.py` | File zip trong `dist/` |
-
-Lưu ý về tái lập:
-
-- Bước 6 không kèm tham số sẽ dùng lại ba corpus test đi kèm và cho đúng các con số trong báo cáo. Thêm `--collect 15000` sẽ thu corpus mới và cho con số khác, vì dữ liệu CT thay đổi liên tục.
-- Bước 1 tải phiên bản mới của danh sách log và ghi đè phiên bản 96.4 đã dùng trong báo cáo. Bước 5 cũng ghi đè corpus phát triển.
-
-## Cấu hình (`config/target_config.json`)
-- `target_domain`, `approved_issuers`: tên miền cần theo dõi và whitelist CA.
-- `allowed_domains`: registrable domain hợp lệ, không cảnh báo tên miền nhái.
-- `known_subdomains`: nếu có giá trị, subdomain ngoài danh sách sẽ bị cảnh báo.
-- `monitoring_rules`: bật/tắt rule, ngưỡng tương đồng.
-- `validity_schedule`, `legacy_max_validity_days`: giới hạn thời hạn theo ngày cấp, theo mục 6.3.2 của Baseline Requirements. `max_validity_days` được dùng khi không biết ngày cấp.
-
-## Cấu trúc
-| Đường dẫn | Vai trò |
+| Luật | Điều kiện cảnh báo |
 |---|---|
-| `src/ct_log_reader.py` | Đọc và parse CT Log |
-| `src/ct_detector.py` | Bộ phát hiện cải tiến |
-| `src/baseline_detector.py` | Ba baseline để so sánh: B1 (Levenshtein toàn chuỗi), B2 (từ khóa), B3 (khoảng cách chỉnh sửa) |
-| `src/main_pipeline.py` | Theo dõi, cảnh báo, lưu SQLite |
-| `src/run_experiments.py`, `benchmark.py`, `evaluate_precision.py`, `eda.py`, `reproduce_paper.py` | Thí nghiệm và đánh giá |
-| `scripts/` | Khóa phiên bản, kiểm tra chính sách thời hạn, đóng gói |
-| `tests/` | Unit, integration, negative tests |
-| `docs/bao_cao.md` | Nháp báo cáo |
-| `docs/slide_va_demo.md` | Dàn ý slide và kịch bản demo |
-| `docs/dataset_card.md` | Thẻ mô tả bộ dữ liệu CTMon-VN-2026 |
-| `docs/figures/` | Hình trong báo cáo (sinh bằng `scripts/make_figures.py`) |
-| `docs/threat_model.md`, `phieu_tai_lap.md`, `paper_mapping.md` | Threat model, phiếu tái lập, ánh xạ với paper |
-| `runs/` | Cấu hình, môi trường, log và raw results từng lần chạy |
+| 1. Nhà cấp chứng thư (CA) | CA cấp chứng thư cho tên miền của tổ chức nhưng nằm ngoài danh sách cho phép. |
+| 2. Tên miền trong SAN | Tên miền sai định dạng hoặc tên miền con chưa được đăng ký khi bật kiểm tra danh sách. |
+| 3. Thời hạn | Thời hạn chứng thư vượt giới hạn áp dụng theo ngày cấp hoặc dữ liệu thời hạn không hợp lệ. |
+| 4. Tên miền nhái | Một tên miền bên ngoài có dấu hiệu mô phỏng tên miền hoặc thương hiệu của tổ chức. |
 
-## Dữ liệu và điều khoản
-Danh sách log lấy từ Google (`data/manifest.json` ghi nguồn, phiên bản, checksum, schema, chất lượng và tóm tắt chính sách sử dụng). Trang chính sách của Chrome không nêu giấy phép cho danh sách; dự án dùng nó với vai trò CT monitor, chỉ đọc. Các corpus hợp thành bộ dữ liệu CTMon-VN-2026, mô tả trong `docs/dataset_card.md`. Các corpus chỉ chứa dữ liệu CT công khai (issuer, SAN, thời hạn) và chỉ nên dùng trong phạm vi môn học.
+Ba luật đầu giúp phát hiện trường hợp cần xác minh với quản trị viên. Luật 4 mở rộng phạm vi sang nhận diện tên miền nhái. Một cảnh báo riêng lẻ chưa đủ để kết luận CA đã cấp sai chứng thư.
 
-## An toàn
-Chỉ đọc API công khai của CT Log, không quét hay kết nối tới các tên miền trong SAN. Chi tiết trong `docs/threat_model.md`.
+## Cài đặt trên Windows
+
+Cần Git và Python 3.13. Chạy các lệnh sau trong PowerShell. Nếu đã tải mã nguồn, mở PowerShell tại thư mục gốc của dự án và bỏ qua hai dòng đầu.
+
+```powershell
+git clone https://github.com/qv1nh201/dt029_ct_monitor.git
+cd dt029_ct_monitor
+py -3.13 -m venv venv
+.\venv\Scripts\python.exe -m pip install -r requirements-lock.txt
+```
+
+## Kiểm thử và chạy demo ngoại tuyến
+
+Bộ kiểm thử sử dụng tên miền giả lập `vinhcompany.com.vn` trong [cấu hình mặc định](config/target_config.json). Nếu đã tùy chỉnh tên miền, hãy đối chiếu với [cấu hình thí nghiệm ngày 05/12/2026](runs/20261205_112848_experiments/target_config.json) trước khi chạy kiểm thử.
+
+Chạy lần lượt hai lệnh sau để kiểm thử và mở chế độ nhập tay.
+
+```powershell
+.\venv\Scripts\python.exe -m pytest tests -q
+.\venv\Scripts\python.exe src/main_pipeline.py
+```
+
+Với cấu hình thí nghiệm, kết quả kiểm thử dự kiến là `74 passed`. Trong demo, nhập lần lượt tên miền, CA và số ngày hiệu lực. Nhấn Enter để dùng CA mặc định Let's Encrypt và thời hạn 90 ngày.
+
+| Tên miền | CA | Số ngày | Kết quả dự kiến |
+|---|---|---:|---|
+| `vinhcompany.com.vn` | Let's Encrypt | 90 | Không cảnh báo |
+| `vinhcompany.com.vn` | Example CA | 90 | HIGH – CA ngoài danh sách |
+| `vinhcompany-login.com` | Let's Encrypt | 90 | CRITICAL – tên miền nhái |
+
+Nhập `exit` tại ô tên miền để thoát. Mặc định chương trình lưu dữ liệu tại `data/ct_monitoring.db` với hai bảng `cert_logs` và `alerts`.
+
+## Tái lập kết quả trong báo cáo
+
+Sau khi cài đặt, có thể chạy các lệnh dưới đây mà không cần kết nối CT Log. Dự án sử dụng 20.000 chứng thư cho giai đoạn phát triển và ba tập kiểm thử, mỗi tập 15.000 chứng thư. Ba lần chạy dùng các seed 29, 101 và 2026.
+
+```powershell
+.\venv\Scripts\python.exe src/eda.py
+.\venv\Scripts\python.exe src/run_experiments.py
+.\venv\Scripts\python.exe scripts/paired_bootstrap.py
+.\venv\Scripts\python.exe src/reproduce_paper.py
+.\venv\Scripts\python.exe scripts/make_figures.py
+```
+
+Các lệnh trên cập nhật tệp kết quả trong `data/`. Mỗi lần chạy thí nghiệm tạo một thư mục mới trong `runs/` với cấu hình, môi trường, nhật ký và kết quả. Script vẽ hình xuất 12 tệp PNG vào `docs/figures/`. Một số biểu đồ sử dụng [kết quả chi tiết ngày 05/12/2026](runs/20261205_112848_experiments/raw_results.csv).
+
+### Kết quả phát hiện tên miền nhái
+
+| Phương pháp | Precision | Recall |
+|---|---:|---:|
+| B1 – So sánh độ tương đồng toàn bộ tên miền | 93,8% | 85,5% |
+| B2 – Tìm từ khóa thương hiệu | 100% | 27,8% |
+| B3 – Khoảng cách chỉnh sửa | 99,1% | 73,6% |
+| Bản cải tiến, tính mọi mức cảnh báo | 99,4% | 100% |
+
+Các chỉ số trên chỉ áp dụng cho **luật 4** trên tập đánh giá gồm 934 mẫu dương tính sinh tự động và 118.919 mẫu âm tính. Bản cải tiến phát hiện đủ 934 mẫu dương tính và đưa ra 6 cảnh báo giả. Dữ liệu này chưa cho phép suy rộng sang mọi trường hợp phishing hoặc cấp nhầm chứng thư ngoài thực tế.
+
+Đối chiếu [kết quả thí nghiệm](data/experiment_results.json), [khoảng tin cậy bootstrap](data/bootstrap_results.json) và [thống kê dữ liệu](data/eda_results.json).
+
+### Đối chiếu với bài báo nền
+
+Grindal, Mueller và Srivastava (2025), [Non-governmental governance of trust on the internet: WebPKI as public good](https://doi.org/10.1093/cybsec/tyaf018).
+
+Đồ án tính lại tỷ trọng chứng thư theo CA trên ba tập CT. Let's Encrypt chiếm trung bình 19,3% trong các tập này. Hình 2 của bài báo ghi 62% trên mẫu website. Hai nghiên cứu sử dụng đơn vị quan sát và thời điểm thu thập khác nhau nên chỉ đối chiếu xu hướng tập trung theo CA. Xem [kết quả theo từng tập](data/paper_reproduction.json).
+
+## Theo dõi CT Log trực tiếp
+
+Bước này cần Internet. Để giữ nguyên dữ liệu thí nghiệm gốc, nên chạy trong một bản sao riêng. Lệnh đầu tải [danh sách CT Log của Google](https://www.gstatic.com/ct/log_list/v3/log_list.json) và ghi đè `data/log_list.json` cùng `data/manifest.json`.
+
+```powershell
+.\venv\Scripts\python.exe src/ingest_dataset.py
+.\venv\Scripts\python.exe src/main_pipeline.py --live --duration 60
+```
+
+Chương trình lưu vị trí đã đọc tại `data/ct_checkpoint.json`. Phiên chạy 60 giây có thể không xuất hiện cảnh báo cho tổ chức giả lập. Dùng chế độ nhập tay để kiểm tra từng tình huống cụ thể.
+
+Để đo tốc độ xử lý, độ trễ và tài nguyên, chạy `.\venv\Scripts\python.exe src/benchmark.py`. [Kết quả đo đã lưu](data/benchmark_results.json) phụ thuộc vào máy, đường truyền và thời điểm công bố bản ghi của từng log.
+
+## Cấu hình và phạm vi sử dụng
+
+- [Cấu hình giám sát](config/target_config.json) dùng `target_domain` cho tên miền chính, `approved_issuers` cho danh sách CA và `allowed_domains` cho các tên miền khác được phép.
+- `known_subdomains` để trống sẽ bỏ qua kiểm tra danh sách tên miền con. Phần `monitoring_rules` điều khiển từng luật, ngưỡng tương đồng và giới hạn thời hạn theo ngày cấp.
+- [Thông tin nguồn dữ liệu](data/manifest.json) ghi phiên bản danh sách log, ngày tải, checksum và thống kê chất lượng. Bản dùng trong báo cáo là 96.4.
+- Chương trình chỉ đọc log theo RFC 6962, chưa hỗ trợ tiled log. Chương trình không truy cập các website xuất hiện trong SAN. Chỉ sử dụng dữ liệu công khai và môi trường được phép.
