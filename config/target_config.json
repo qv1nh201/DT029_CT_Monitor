@@ -1,0 +1,35 @@
+{
+  "target_domain": "Microsoft.com.vn",
+  "organization_name": "Vinh Company Corporation",
+  "approved_issuers": [
+    "Let's Encrypt",
+    "DigiCert Inc",
+    "Google Trust Services LLC",
+    "Google Trust Services",
+    "Sectigo Limited"
+  ],
+  "allowed_domains": [],
+  "known_subdomains": [],
+  "monitoring_rules": {
+    "check_san_policy": true,
+    "check_unapproved_issuer": true,
+    "check_typosquatting": true,
+    "typosquatting_threshold": 0.85,
+    "max_validity_days": 200,
+    "legacy_max_validity_days": 398,
+    "validity_schedule": [
+      {
+        "issued_from": "2026-03-15",
+        "max_days": 200
+      },
+      {
+        "issued_from": "2027-03-15",
+        "max_days": 100
+      },
+      {
+        "issued_from": "2029-03-15",
+        "max_days": 47
+      }
+    ]
+  }
+}

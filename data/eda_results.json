@@ -1,0 +1,231 @@
+{
+  "log_list": {
+    "statistics": {
+      "version": "96.4",
+      "operators_count": 11,
+      "log_list_timestamp": "2026-11-08T13:44:13Z",
+      "total_ct_logs": 26
+    },
+    "quality": {
+      "states": {
+        "usable": 21,
+        "readonly": 2,
+        "retired": 3
+      },
+      "tiled_logs_not_counted": 63,
+      "duplicate_log_ids": 0,
+      "logs_missing_required_fields": 0,
+      "logs_without_temporal_interval": 0
+    }
+  },
+  "corpora": {
+    "eval_corpus.jsonl": {
+      "certificates": 20000,
+      "certs_without_dns_san": 1534,
+      "san_total": 28541,
+      "san_unique": 25146,
+      "san_per_cert": {
+        "median": 1.0,
+        "max": 100
+      },
+      "wildcard_share": 0.0935,
+      "idn_share": 0.0003,
+      "validity_days": {
+        "median": 7.0,
+        "p95": 91,
+        "max": 398,
+        "over_200": 100
+      },
+      "top_issuer_orgs": [
+        [
+          "Amazon",
+          6308
+        ],
+        [
+          "Let's Encrypt",
+          4493
+        ],
+        [
+          "DigiCert Inc",
+          4021
+        ],
+        [
+          "Google Trust Services",
+          3952
+        ],
+        [
+          "ZeroSSL GmbH",
+          393
+        ],
+        [
+          "Microsoft Corporation",
+          333
+        ],
+        [
+          "GlobalSign nv-sa",
+          221
+        ],
+        [
+          "SSL Corporation",
+          55
+        ]
+      ]
+    },
+    "test_corpus_1.jsonl": {
+      "certificates": 15000,
+      "certs_without_dns_san": 994,
+      "san_total": 22607,
+      "san_unique": 20199,
+      "san_per_cert": {
+        "median": 1.0,
+        "max": 100
+      },
+      "wildcard_share": 0.13,
+      "idn_share": 0.0006,
+      "validity_days": {
+        "median": 7.0,
+        "p95": 91,
+        "max": 398,
+        "over_200": 51
+      },
+      "top_issuer_orgs": [
+        [
+          "Amazon",
+          4960
+        ],
+        [
+          "Google Trust Services",
+          3327
+        ],
+        [
+          "DigiCert Inc",
+          3280
+        ],
+        [
+          "Let's Encrypt",
+          2687
+        ],
+        [
+          "Microsoft Corporation",
+          220
+        ],
+        [
+          "ZeroSSL GmbH",
+          210
+        ],
+        [
+          "GlobalSign nv-sa",
+          66
+        ],
+        [
+          "SSL Corporation",
+          65
+        ]
+      ]
+    },
+    "test_corpus_2.jsonl": {
+      "certificates": 15000,
+      "certs_without_dns_san": 849,
+      "san_total": 22706,
+      "san_unique": 19859,
+      "san_per_cert": {
+        "median": 1.0,
+        "max": 100
+      },
+      "wildcard_share": 0.123,
+      "idn_share": 0.0004,
+      "validity_days": {
+        "median": 7.0,
+        "p95": 91,
+        "max": 398,
+        "over_200": 64
+      },
+      "top_issuer_orgs": [
+        [
+          "Amazon",
+          4866
+        ],
+        [
+          "DigiCert Inc",
+          3326
+        ],
+        [
+          "Google Trust Services",
+          3077
+        ],
+        [
+          "Let's Encrypt",
+          2709
+        ],
+        [
+          "Microsoft Corporation",
+          325
+        ],
+        [
+          "ZeroSSL GmbH",
+          270
+        ],
+        [
+          "SSL Corporation",
+          123
+        ],
+        [
+          "GlobalSign nv-sa",
+          92
+        ]
+      ]
+    },
+    "test_corpus_3.jsonl": {
+      "certificates": 15000,
+      "certs_without_dns_san": 1081,
+      "san_total": 21383,
+      "san_unique": 18694,
+      "san_per_cert": {
+        "median": 1.0,
+        "max": 100
+      },
+      "wildcard_share": 0.0941,
+      "idn_share": 0.0005,
+      "validity_days": {
+        "median": 7.0,
+        "p95": 91,
+        "max": 398,
+        "over_200": 58
+      },
+      "top_issuer_orgs": [
+        [
+          "Amazon",
+          4635
+        ],
+        [
+          "Let's Encrypt",
+          3297
+        ],
+        [
+          "DigiCert Inc",
+          3290
+        ],
+        [
+          "Google Trust Services",
+          2701
+        ],
+        [
+          "Microsoft Corporation",
+          395
+        ],
+        [
+          "ZeroSSL GmbH",
+          316
+        ],
+        [
+          "GlobalSign nv-sa",
+          155
+        ],
+        [
+          "GoDaddy.com",
+          60
+        ]
+      ]
+    }
+  }
+}

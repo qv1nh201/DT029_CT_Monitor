@@ -1,0 +1,362 @@
+{
+  "created_at": "2026-11-09T16:13:57.966041",
+  "active_logs": 9,
+  "runs": [
+    {
+      "throughput": {
+        "entries": 5000,
+        "parsed": 5000,
+        "parse_only_per_sec": 14002.5,
+        "baseline_detector_per_sec": 460872.0,
+        "improved_detector_per_sec": 18264.4,
+        "parse_plus_detector_per_sec": 6723.7,
+        "sqlite_store_all_per_sec": 10464.2
+      },
+      "live": {
+        "duration_seconds": 120,
+        "entries": 21172,
+        "unique_certificates": 8229,
+        "observed_entries_per_sec": 176.4,
+        "http_errors": 0,
+        "rate_limited": 2,
+        "time_to_detect_seconds": {
+          "samples": 8229,
+          "median": 93.124,
+          "p95": 238.36,
+          "max": 250.914
+        },
+        "fetch_to_verdict_ms": {
+          "samples": 8229,
+          "median": 11.456,
+          "p95": 33.774,
+          "max": 45.559
+        },
+        "per_log_time_to_detect_seconds": {
+          "DigiCert Sphinx2026h2": {
+            "samples": 472,
+            "median": 5.003,
+            "p95": 13.725,
+            "max": 14.947
+          },
+          "DigiCert Wyvern2026h2": {
+            "samples": 2499,
+            "median": 8.593,
+            "p95": 13.195,
+            "max": 14.559
+          },
+          "Google Argon2026h2": {
+            "samples": 953,
+            "median": 96.523,
+            "p95": 119.533,
+            "max": 157.577
+          },
+          "Google Xenon2026h2": {
+            "samples": 588,
+            "median": 96.779,
+            "p95": 113.397,
+            "max": 139.245
+          },
+          "Sectigo Elephant2026h2": {
+            "samples": 1461,
+            "median": 156.52,
+            "p95": 179.432,
+            "max": 180.654
+          },
+          "Sectigo Tiger2026h2": {
+            "samples": 427,
+            "median": 71.31,
+            "p95": 118.95,
+            "max": 162.739
+          },
+          "TrustAsia log2026a": {
+            "samples": 618,
+            "median": 241.173,
+            "p95": 250.256,
+            "max": 250.914
+          },
+          "TrustAsia log2026b": {
+            "samples": 1211,
+            "median": 154.918,
+            "p95": 205.267,
+            "max": 209.258
+          }
+        },
+        "backlog_entries_at_end": {
+          "Google Argon2026h2": 0,
+          "Google Xenon2026h2": 0,
+          "DigiCert Wyvern2026h2": 0,
+          "DigiCert Sphinx2026h2": 218,
+          "Sectigo Elephant2026h2": 0,
+          "Sectigo Tiger2026h2": 0,
+          "TrustAsia log2026a": 0,
+          "TrustAsia log2026b": 0
+        },
+        "cpu_percent_of_one_core": 6.7,
+        "rss_mb": 103.8,
+        "download_mb_per_minute": 63.04
+      }
+    },
+    {
+      "throughput": {
+        "entries": 5000,
+        "parsed": 5000,
+        "parse_only_per_sec": 13919.3,
+        "baseline_detector_per_sec": 469814.4,
+        "improved_detector_per_sec": 18759.5,
+        "parse_plus_detector_per_sec": 6706.2,
+        "sqlite_store_all_per_sec": 9903.2
+      },
+      "live": {
+        "duration_seconds": 120,
+        "entries": 21938,
+        "unique_certificates": 10955,
+        "observed_entries_per_sec": 182.8,
+        "http_errors": 7,
+        "rate_limited": 2,
+        "time_to_detect_seconds": {
+          "samples": 10955,
+          "median": 110.023,
+          "p95": 285.144,
+          "max": 308.866
+        },
+        "fetch_to_verdict_ms": {
+          "samples": 10955,
+          "median": 13.833,
+          "p95": 39.281,
+          "max": 49.767
+        },
+        "per_log_time_to_detect_seconds": {
+          "DigiCert Sphinx2026h2": {
+            "samples": 472,
+            "median": 5.094,
+            "p95": 13.612,
+            "max": 15.228
+          },
+          "DigiCert Wyvern2026h2": {
+            "samples": 2616,
+            "median": 8.045,
+            "p95": 13.369,
+            "max": 14.615
+          },
+          "Google Argon2026h2": {
+            "samples": 958,
+            "median": 93.734,
+            "p95": 114.828,
+            "max": 147.861
+          },
+          "Google Xenon2026h2": {
+            "samples": 444,
+            "median": 100.337,
+            "p95": 122.326,
+            "max": 140.432
+          },
+          "Sectigo Elephant2026h2": {
+            "samples": 2443,
+            "median": 132.932,
+            "p95": 174.788,
+            "max": 179.745
+          },
+          "Sectigo Tiger2026h2": {
+            "samples": 442,
+            "median": 82.651,
+            "p95": 155.443,
+            "max": 161.688
+          },
+          "TrustAsia log2026a": {
+            "samples": 675,
+            "median": 231.2,
+            "p95": 248.078,
+            "max": 264.945
+          },
+          "TrustAsia log2026b": {
+            "samples": 2905,
+            "median": 249.186,
+            "p95": 301.311,
+            "max": 308.866
+          }
+        },
+        "backlog_entries_at_end": {
+          "Google Argon2026h2": 309,
+          "Google Xenon2026h2": 132,
+          "DigiCert Wyvern2026h2": 0,
+          "DigiCert Sphinx2026h2": 265,
+          "Sectigo Elephant2026h2": 0,
+          "Sectigo Tiger2026h2": 0,
+          "TrustAsia log2026a": 0,
+          "TrustAsia log2026b": 0
+        },
+        "cpu_percent_of_one_core": 6.9,
+        "rss_mb": 112.2,
+        "download_mb_per_minute": 65.09
+      }
+    },
+    {
+      "throughput": {
+        "entries": 5000,
+        "parsed": 5000,
+        "parse_only_per_sec": 14126.1,
+        "baseline_detector_per_sec": 425890.8,
+        "improved_detector_per_sec": 17143.2,
+        "parse_plus_detector_per_sec": 6615.5,
+        "sqlite_store_all_per_sec": 10674.3
+      },
+      "live": {
+        "duration_seconds": 120,
+        "entries": 20926,
+        "unique_certificates": 10550,
+        "observed_entries_per_sec": 174.4,
+        "http_errors": 0,
+        "rate_limited": 2,
+        "time_to_detect_seconds": {
+          "samples": 10550,
+          "median": 118.223,
+          "p95": 286.284,
+          "max": 315.406
+        },
+        "fetch_to_verdict_ms": {
+          "samples": 10550,
+          "median": 15.311,
+          "p95": 39.094,
+          "max": 52.197
+        },
+        "per_log_time_to_detect_seconds": {
+          "DigiCert Sphinx2026h2": {
+            "samples": 370,
+            "median": 5.25,
+            "p95": 12.719,
+            "max": 14.76
+          },
+          "DigiCert Wyvern2026h2": {
+            "samples": 1995,
+            "median": 8.409,
+            "p95": 13.077,
+            "max": 14.781
+          },
+          "Google Argon2026h2": {
+            "samples": 758,
+            "median": 94.408,
+            "p95": 111.223,
+            "max": 141.36
+          },
+          "Google Xenon2026h2": {
+            "samples": 513,
+            "median": 94.491,
+            "p95": 107.778,
+            "max": 136.162
+          },
+          "Sectigo Elephant2026h2": {
+            "samples": 1856,
+            "median": 130.794,
+            "p95": 158.736,
+            "max": 160.162
+          },
+          "Sectigo Tiger2026h2": {
+            "samples": 1049,
+            "median": 67.501,
+            "p95": 143.421,
+            "max": 160.395
+          },
+          "TrustAsia log2026a": {
+            "samples": 1108,
+            "median": 210.721,
+            "p95": 234.684,
+            "max": 254.874
+          },
+          "TrustAsia log2026b": {
+            "samples": 2901,
+            "median": 254.094,
+            "p95": 309.094,
+            "max": 315.406
+          }
+        },
+        "backlog_entries_at_end": {
+          "Google Argon2026h2": 268,
+          "Google Xenon2026h2": 408,
+          "DigiCert Wyvern2026h2": 0,
+          "DigiCert Sphinx2026h2": 179,
+          "Sectigo Elephant2026h2": 0,
+          "Sectigo Tiger2026h2": 0,
+          "TrustAsia log2026a": 0,
+          "TrustAsia log2026b": 0
+        },
+        "cpu_percent_of_one_core": 7.2,
+        "rss_mb": 113.8,
+        "download_mb_per_minute": 62.7
+      }
+    }
+  ],
+  "aggregate": {
+    "parse_only_per_sec": {
+      "mean": 14015.97,
+      "sd": 104.06,
+      "min": 13919.3,
+      "max": 14126.1
+    },
+    "baseline_detector_per_sec": {
+      "mean": 452192.4,
+      "sd": 23212.55,
+      "min": 425890.8,
+      "max": 469814.4
+    },
+    "improved_detector_per_sec": {
+      "mean": 18055.7,
+      "sd": 828.11,
+      "min": 17143.2,
+      "max": 18759.5
+    },
+    "parse_plus_detector_per_sec": {
+      "mean": 6681.8,
+      "sd": 58.08,
+      "min": 6615.5,
+      "max": 6723.7
+    },
+    "sqlite_store_all_per_sec": {
+      "mean": 10347.23,
+      "sd": 398.63,
+      "min": 9903.2,
+      "max": 10674.3
+    },
+    "ttd_median_seconds": {
+      "mean": 107.12,
+      "sd": 12.8,
+      "min": 93.12,
+      "max": 118.22
+    },
+    "ttd_p95_seconds": {
+      "mean": 269.93,
+      "sd": 27.35,
+      "min": 238.36,
+      "max": 286.28
+    },
+    "fetch_to_verdict_median_ms": {
+      "mean": 13.53,
+      "sd": 1.94,
+      "min": 11.46,
+      "max": 15.31
+    },
+    "observed_entries_per_sec": {
+      "mean": 177.87,
+      "sd": 4.39,
+      "min": 174.4,
+      "max": 182.8
+    },
+    "cpu_percent_of_one_core": {
+      "mean": 6.93,
+      "sd": 0.25,
+      "min": 6.7,
+      "max": 7.2
+    },
+    "rss_mb": {
+      "mean": 109.93,
+      "sd": 5.37,
+      "min": 103.8,
+      "max": 113.8
+    },
+    "download_mb_per_minute": {
+      "mean": 63.61,
+      "sd": 1.29,
+      "min": 62.7,
+      "max": 65.09
+    }
+  }
+}

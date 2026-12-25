@@ -1,0 +1,45 @@
+{
+  "created_at": "2026-11-16T15:45:38.262967",
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",
+  "cpu_logical": 12,
+  "cpu_physical": 6,
+  "ram_gb": 15.9,
+  "config_sha256": "a67a007363ac2f64a2f85c96f9b1b06fabfe47d495e611e255e9930c6fd5d8a7",
+  "requirements_lock_sha256": "26491a7f2fd65c864a9aaca1926ecf596293e1b6d87ad72b344b16038f4cfe61",
+  "log_list_sha256": "fe4ee1c76013f8005f0a95db3ba041e14ca6ef888063b7c325f999cb8477ee62",
+  "parameters": {
+    "seeds": [
+      29,
+      101,
+      2026
+    ],
+    "targets": [
+      [
+        "vinhcompany.com.vn",
+        "vinh",
+        "company"
+      ],
+      [
+        "thanhdatlogistics.com.vn",
+        "thanhdat",
+        "logistics"
+      ],
+      [
+        "hoanganhtravel.vn",
+        "hoanganh",
+        "travel"
+      ]
+    ],
+    "cap": 30,
+    "techniques": [
+      "tld_swap",
+      "homoglyph",
+      "combosquatting",
+      "subdomain_embedding",
+      "common_typo",
+      "similarity"
+    ]
+  }
+}

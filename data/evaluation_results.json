@@ -1,0 +1,156 @@
+{
+  "created_at": "2026-11-09T15:47:06.138573",
+  "target_domain": "vinhcompany.com.vn",
+  "threshold": 0.85,
+  "corpus": {
+    "certificates": 20000,
+    "sha256": "d9af0b89a36cdb2d906c169d590d13ec1e48a81d73779107ffc9b73a25d4bf1c"
+  },
+  "dataset": {
+    "positives": 148,
+    "negatives": 25191
+  },
+  "domain_detection": {
+    "high_and_critical": {
+      "tp": 148,
+      "fp": 1,
+      "fn": 0,
+      "tn": 25190,
+      "precision": 0.9933,
+      "recall": 1.0,
+      "f1": 0.9966,
+      "recall_by_technique": {
+        "combosquatting": "48/48",
+        "homoglyph_ascii": "4/4",
+        "homoglyph_punycode": "5/5",
+        "homoglyph_unicode": "5/5",
+        "hyphen_insertion": "10/10",
+        "subdomain_embedding": "9/9",
+        "subdomain_of_lookalike": "8/8",
+        "tld_swap": "8/8",
+        "typo_nearby_key": "19/19",
+        "typo_omission": "11/11",
+        "typo_repetition": "11/11",
+        "typo_transposition": "10/10"
+      },
+      "false_alarms_by_group": {
+        "generic_word": "0/5",
+        "legit_subdomain": "0/9",
+        "other_org_name": "1/23",
+        "other_org_same_prefix": "0/8",
+        "real_ct_san": "0/25146"
+      },
+      "examples_missed_or_false_alarm": {
+        "other_org_name": [
+          "binhcompany.com.vn"
+        ]
+      }
+    },
+    "all_alerts": {
+      "tp": 148,
+      "fp": 5,
+      "fn": 0,
+      "tn": 25186,
+      "precision": 0.9673,
+      "recall": 1.0,
+      "f1": 0.9834,
+      "recall_by_technique": {
+        "combosquatting": "48/48",
+        "homoglyph_ascii": "4/4",
+        "homoglyph_punycode": "5/5",
+        "homoglyph_unicode": "5/5",
+        "hyphen_insertion": "10/10",
+        "subdomain_embedding": "9/9",
+        "subdomain_of_lookalike": "8/8",
+        "tld_swap": "8/8",
+        "typo_nearby_key": "19/19",
+        "typo_omission": "11/11",
+        "typo_repetition": "11/11",
+        "typo_transposition": "10/10"
+      },
+      "false_alarms_by_group": {
+        "generic_word": "0/5",
+        "legit_subdomain": "0/9",
+        "other_org_name": "5/23",
+        "other_org_same_prefix": "0/8",
+        "real_ct_san": "0/25146"
+      },
+      "examples_missed_or_false_alarm": {
+        "other_org_name": [
+          "linhcompany.com.vn",
+          "binhcompany.com.vn",
+          "ninhcompany.com.vn",
+          "minhcompany.com.vn",
+          "thinhcompany.com.vn"
+        ]
+      }
+    }
+  },
+  "threshold_sweep": {
+    "0.75": {
+      "tp": 148,
+      "fp": 17,
+      "fn": 0,
+      "tn": 25174,
+      "precision": 0.897,
+      "recall": 1.0,
+      "f1": 0.9457
+    },
+    "0.8": {
+      "tp": 148,
+      "fp": 7,
+      "fn": 0,
+      "tn": 25184,
+      "precision": 0.9548,
+      "recall": 1.0,
+      "f1": 0.9769
+    },
+    "0.85": {
+      "tp": 148,
+      "fp": 5,
+      "fn": 0,
+      "tn": 25186,
+      "precision": 0.9673,
+      "recall": 1.0,
+      "f1": 0.9834
+    },
+    "0.9": {
+      "tp": 148,
+      "fp": 4,
+      "fn": 0,
+      "tn": 25187,
+      "precision": 0.9737,
+      "recall": 1.0,
+      "f1": 0.9867
+    },
+    "0.95": {
+      "tp": 148,
+      "fp": 1,
+      "fn": 0,
+      "tn": 25190,
+      "precision": 0.9933,
+      "recall": 1.0,
+      "f1": 0.9966
+    }
+  },
+  "certificate_rules": {
+    "UNAPPROVED_ISSUER": {
+      "tp": 35,
+      "fp": 0,
+      "fn": 0,
+      "tn": 15,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "EXCESSIVE_VALIDITY": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  }
+}

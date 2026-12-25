@@ -1,0 +1,53 @@
+{
+    "download_timestamp": "2026-11-09T16:05:33.710029",
+    "dataset_url": "https://www.gstatic.com/ct/log_list/v3/log_list.json",
+    "file_size_bytes": 65356,
+    "sha256_checksum": "fe4ee1c76013f8005f0a95db3ba041e14ca6ef888063b7c325f999cb8477ee62",
+    "md5_checksum": "e9a145f82ad7897aa94888213851c89d",
+    "dataset_statistics": {
+        "version": "96.4",
+        "operators_count": 11,
+        "log_list_timestamp": "2026-11-08T13:44:13Z",
+        "total_ct_logs": 26
+    },
+    "data_quality": {
+        "states": {
+            "usable": 21,
+            "readonly": 2,
+            "retired": 3
+        },
+        "tiled_logs_not_counted": 63,
+        "duplicate_log_ids": 0,
+        "logs_missing_required_fields": 0,
+        "logs_without_temporal_interval": 0
+    },
+    "schema": {
+        "top_level_fields": [
+            "log_list_timestamp",
+            "operators",
+            "version"
+        ],
+        "operator_fields": [
+            "email",
+            "logs",
+            "name",
+            "tiled_logs"
+        ],
+        "log_fields": [
+            "description",
+            "key",
+            "log_id",
+            "mmd",
+            "state",
+            "temporal_interval",
+            "url"
+        ]
+    },
+    "terms_of_use": {
+        "policy_url": "https://googlechrome.github.io/CertificateTransparency/log_lists.html",
+        "license": "Trang chính sách không nêu giấy phép cho các file danh sách log",
+        "summary": "Danh sách dành cho bên nộp chứng thư và CT monitor/auditor; không được dùng để thực thi CT trong TLS client khác Chrome nếu chưa được nhóm CT của Chrome cho phép bằng văn bản; không có SLA nên cần lưu bản cache; thay đổi được thông báo qua danh sách thư ct-policy",
+        "project_use": "Dùng với vai trò CT monitor cho mục đích học tập, chỉ đọc",
+        "checked_on": "2026-11-16"
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-11-09T16:07:26.913079",
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",
+  "cpu_logical": 12,
+  "cpu_physical": 6,
+  "ram_gb": 15.9,
+  "config_sha256": "f446766f7b364cb82369cbbff946d781f25ad93fc717dd8bf7139d9033e9686e",
+  "requirements_lock_sha256": "26491a7f2fd65c864a9aaca1926ecf596293e1b6d87ad72b344b16038f4cfe61",
+  "log_list_sha256": "fe4ee1c76013f8005f0a95db3ba041e14ca6ef888063b7c325f999cb8477ee62",
+  "parameters": {
+    "runs": 3,
+    "entries": 5000,
+    "live_seconds": 120,
+    "output": "D:\\learn\\HKcuoi\\antoandulieu\\cuoiki\\dt029_ct_monitor\\data\\benchmark_results.json"
+  }
+}

@@ -1,0 +1,7 @@
+2026-11-09 16:07:27,056 INFO Lần 1: tải 5000 entry từ 9 log
+2026-11-09 16:07:37,167 INFO Lần 1: đo time-to-detect 120 giây
+2026-11-09 16:09:37,249 INFO Lần 2: tải 5000 entry từ 9 log
+2026-11-09 16:09:47,432 INFO Lần 2: đo time-to-detect 120 giây
+2026-11-09 16:11:47,645 INFO Lần 3: tải 5000 entry từ 9 log
+2026-11-09 16:11:57,811 INFO Lần 3: đo time-to-detect 120 giây
+2026-11-09 16:13:57,968 INFO Đã lưu kết quả vào D:\learn\HKcuoi\antoandulieu\cuoiki\dt029_ct_monitor\runs\20261109_160726_benchmark

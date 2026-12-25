@@ -1,0 +1,104 @@
+{
+  "run": "20261205_112848_experiments",
+  "bootstrap_replicates": 2000,
+  "seed": 2026,
+  "n_items": 119853,
+  "comparisons": {
+    "baseline": {
+      "precision": {
+        "improved": 0.9936,
+        "baseline": 0.9378,
+        "delta": 0.0558,
+        "ci95": [
+          0.0407,
+          0.0717
+        ],
+        "p_bootstrap": "< 0.0005"
+      },
+      "recall": {
+        "improved": 1.0,
+        "baseline": 0.8555,
+        "delta": 0.1445,
+        "ci95": [
+          0.1225,
+          0.1668
+        ],
+        "p_bootstrap": "< 0.0005"
+      },
+      "f1": {
+        "improved": 0.9968,
+        "baseline": 0.8947,
+        "delta": 0.1021,
+        "ci95": [
+          0.0874,
+          0.1177
+        ],
+        "p_bootstrap": "< 0.0005"
+      }
+    },
+    "baseline_keyword": {
+      "precision": {
+        "improved": 0.9936,
+        "baseline": 1.0,
+        "delta": -0.0064,
+        "ci95": [
+          -0.0121,
+          -0.0021
+        ],
+        "p_bootstrap": 0.005
+      },
+      "recall": {
+        "improved": 1.0,
+        "baseline": 0.2784,
+        "delta": 0.7216,
+        "ci95": [
+          0.6916,
+          0.75
+        ],
+        "p_bootstrap": "< 0.0005"
+      },
+      "f1": {
+        "improved": 0.9968,
+        "baseline": 0.4355,
+        "delta": 0.5613,
+        "ci95": [
+          0.5256,
+          0.5961
+        ],
+        "p_bootstrap": "< 0.0005"
+      }
+    },
+    "baseline_edit_distance": {
+      "precision": {
+        "improved": 0.9936,
+        "baseline": 0.9913,
+        "delta": 0.0023,
+        "ci95": [
+          -0.0012,
+          0.0067
+        ],
+        "p_bootstrap": 0.208
+      },
+      "recall": {
+        "improved": 1.0,
+        "baseline": 0.7355,
+        "delta": 0.2645,
+        "ci95": [
+          0.2374,
+          0.2924
+        ],
+        "p_bootstrap": "< 0.0005"
+      },
+      "f1": {
+        "improved": 0.9968,
+        "baseline": 0.8445,
+        "delta": 0.1523,
+        "ci95": [
+          0.1346,
+          0.1715
+        ],
+        "p_bootstrap": "< 0.0005"
+      }
+    }
+  }
+}

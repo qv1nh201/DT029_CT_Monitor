@@ -1,0 +1,10 @@
+2026-12-05 11:28:53,515 INFO Xong run 0, target vinhcompany.com.vn
+2026-12-05 11:28:58,270 INFO Xong run 0, target thanhdatlogistics.com.vn
+2026-12-05 11:29:03,202 INFO Xong run 0, target hoanganhtravel.vn
+2026-12-05 11:29:09,023 INFO Xong run 1, target vinhcompany.com.vn
+2026-12-05 11:29:14,931 INFO Xong run 1, target thanhdatlogistics.com.vn
+2026-12-05 11:29:20,738 INFO Xong run 1, target hoanganhtravel.vn
+2026-12-05 11:29:22,200 INFO Xong run 2, target vinhcompany.com.vn
+2026-12-05 11:29:23,716 INFO Xong run 2, target thanhdatlogistics.com.vn
+2026-12-05 11:29:25,217 INFO Xong run 2, target hoanganhtravel.vn
+2026-12-05 11:29:27,918 INFO Đã lưu kết quả vào runs\20261205_112848_experiments

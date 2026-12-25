@@ -1,0 +1,13 @@
+2026-11-09 16:05:42,907 INFO Corpus test 1: 15000 chứng thư
+2026-11-09 16:05:48,773 INFO Corpus test 2: 15000 chứng thư
+2026-11-09 16:05:53,869 INFO Corpus test 3: 15000 chứng thư
+2026-11-09 16:05:58,603 INFO Xong run 0, target vinhcompany.com.vn
+2026-11-09 16:06:03,136 INFO Xong run 0, target thanhdatlogistics.com.vn
+2026-11-09 16:06:07,600 INFO Xong run 0, target hoanganhtravel.vn
+2026-11-09 16:06:12,917 INFO Xong run 1, target vinhcompany.com.vn
+2026-11-09 16:06:18,288 INFO Xong run 1, target thanhdatlogistics.com.vn
+2026-11-09 16:06:23,692 INFO Xong run 1, target hoanganhtravel.vn
+2026-11-09 16:06:25,113 INFO Xong run 2, target vinhcompany.com.vn
+2026-11-09 16:06:26,536 INFO Xong run 2, target thanhdatlogistics.com.vn
+2026-11-09 16:06:28,248 INFO Xong run 2, target hoanganhtravel.vn
+2026-11-09 16:06:30,080 INFO Đã lưu kết quả vào D:\learn\HKcuoi\antoandulieu\cuoiki\dt029_ct_monitor\runs\20261109_160536_experiments

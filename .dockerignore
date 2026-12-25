@@ -1,0 +1,7 @@
+venv/
+dist/
+.git/
+**/__pycache__/
+.pytest_cache/
+data/ct_monitoring.db*
+data/ct_checkpoint.json*

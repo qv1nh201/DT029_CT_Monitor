@@ -1,0 +1,65 @@
+{
+  "paper_lets_encrypt_share": 0.62,
+  "observed_lets_encrypt_mean": 0.1932,
+  "observed_lets_encrypt_sd": 0.0231,
+  "per_corpus": [
+    {
+      "certificates": 15000,
+      "share": {
+        "Amazon": 0.3307,
+        "DigiCert": 0.224,
+        "Google Trust Services": 0.2218,
+        "Let's Encrypt": 0.1791,
+        "Microsoft": 0.0147,
+        "ZeroSSL": 0.014,
+        "Khác": 0.0079,
+        "GlobalSign": 0.0044,
+        "Sectigo": 0.0023,
+        "GoDaddy": 0.0011
+      },
+      "lets_encrypt_ci95": [
+        0.1731,
+        0.1854
+      ]
+    },
+    {
+      "certificates": 15000,
+      "share": {
+        "Amazon": 0.3244,
+        "DigiCert": 0.2258,
+        "Google Trust Services": 0.2051,
+        "Let's Encrypt": 0.1806,
+        "Microsoft": 0.0217,
+        "ZeroSSL": 0.0181,
+        "Khác": 0.0123,
+        "GlobalSign": 0.0061,
+        "GoDaddy": 0.0039,
+        "Sectigo": 0.002
+      },
+      "lets_encrypt_ci95": [
+        0.1745,
+        0.1868
+      ]
+    },
+    {
+      "certificates": 15000,
+      "share": {
+        "Amazon": 0.309,
+        "DigiCert": 0.222,
+        "Let's Encrypt": 0.2198,
+        "Google Trust Services": 0.1801,
+        "Microsoft": 0.0263,
+        "ZeroSSL": 0.0211,
+        "GlobalSign": 0.0103,
+        "Khác": 0.0052,
+        "GoDaddy": 0.0043,
+        "Sectigo": 0.0019
+      },
+      "lets_encrypt_ci95": [
+        0.2132,
+        0.2265
+      ]
+    }
+  ],
+  "caveat": "Khác phương pháp với paper: tỷ trọng chứng thư trong log RFC 6962, không phải website; không gồm tiled log, nơi Let's Encrypt đã chuyển sang."
+}
