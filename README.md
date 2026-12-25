@@ -1,6 +1,6 @@
 # DT029 • Theo dõi Certificate Transparency để phát hiện cấp nhầm chứng thư
 
-Đồ án cuối kỳ môn **An toàn và bảo mật hệ thống thông tin**  
+Báo cáo cuối kỳ môn An toàn và bảo mật hệ thống thông tin
 Trần Hồ Quang Vinh 
 11_DH_CNPM1
 1150080082
