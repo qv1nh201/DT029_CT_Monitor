@@ -1,0 +1,7 @@
+﻿Nhóm kỹ thuật,Số mẫu,B1,B2,B3,Cải tiến
+Ghép thương hiệu (combosquatting),129,66%,100%,0%,100%
+Ghép từ khóa tiếng Việt (unseen),60,43%,100%,0%,100%
+"Giấu trong subdomain, kể cả bản tiếng Việt",42,0%,100%,0%,100%
+Đổi hậu tố,23,83%,100%,100%,100%
+"Lỗi gõ, chèn gạch nối, homoglyph ASCII và Unicode, subdomain của tên miền nhái, 3 nhóm lỗi gõ unseen",680,97–100%,0–14%,100%,100%
+Homoglyph dạng punycode,16,38%,0%,0%,100%

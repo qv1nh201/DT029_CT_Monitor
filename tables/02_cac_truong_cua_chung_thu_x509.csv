@@ -1,0 +1,5 @@
+﻿Trường,Ý nghĩa,Dùng trong luật
+Subject Alternative Name (SAN),Danh sách tên miền mà chứng thư có hiệu lực,"Rule 2, Rule 4"
+Issuer,Tên phân biệt của CA cấp chứng thư,Rule 1
+"notBefore, notAfter",Thời điểm bắt đầu và kết thúc hiệu lực,Rule 3
+Serial Number,Số hiệu do CA cấp,Khử trùng

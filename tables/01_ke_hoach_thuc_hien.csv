@@ -1,0 +1,11 @@
+﻿Tuần,Nội dung công việc,Kết quả đạt được
+Tuần 1,"Tìm hiểu đề tài, đọc bài báo nền và RFC 6962","Đề cương đồ án, tóm tắt bài báo nền"
+Tuần 2,Khảo sát công trình liên quan và các nguồn dữ liệu CT,"Bảng 1, Bảng 2"
+Tuần 3,"Xác định khoảng trống, mục tiêu và mô hình đe dọa","Mục 1.7, chương 2, mục 3.2"
+Tuần 4,"Viết phần đọc CT Log, parse chứng thư và khử trùng",Pipeline đọc log chạy được trên log thật
+Tuần 5,Cài đặt bốn nhóm luật và baseline B1,Bộ phát hiện và bộ kiểm thử đơn vị
+Tuần 6,"Thu dữ liệu phát triển, chỉnh luật và khóa ngưỡng","Phần dev của CTMon-VN-2026, ngưỡng 0,85"
+Tuần 7,"Thu ba corpus test, chạy thực nghiệm với ba seed","Precision, Recall, kiểm định McNemar"
+Tuần 8,"Thêm baseline B2, B3, bootstrap, ablation; đo throughput và time-to-detect",Kết quả chương 4
+Tuần 9,"Vẽ hình, phân tích lỗi, viết báo cáo",Bản nháp báo cáo
+Tuần 10,"Hoàn thiện báo cáo, slide, kiểm tra tái lập",Báo cáo hoàn chỉnh và mã nguồn

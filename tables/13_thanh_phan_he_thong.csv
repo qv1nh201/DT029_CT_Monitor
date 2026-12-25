@@ -1,0 +1,7 @@
+﻿Thành phần,File,Vai trò
+Tải danh sách log,src/ingest_dataset.py,"Tải, tính checksum, ghi manifest"
+Đọc log,src/ct_log_reader.py,"Đọc, parse, khử trùng, checkpoint"
+Baseline,src/baseline_detector.py,Bộ phát hiện đơn giản để so sánh
+Bản cải tiến,src/ct_detector.py,Bốn nhóm luật
+Pipeline,src/main_pipeline.py,"Chạy live, cảnh báo, lưu SQLite"
+Thí nghiệm,"src/run_experiments.py, src/benchmark.py","Ma trận thí nghiệm, đo hiệu năng"

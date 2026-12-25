@@ -1,0 +1,6 @@
+﻿Nội dung của bài báo,Phần tương ứng trong đồ án,Mức so sánh được
+Let's Encrypt chiếm khoảng 62% chứng thư của mẫu website (01/2023),"19,3 ± 2,3% chứng thư trong log RFC 6962 (11/2026)",Không so sánh trực tiếp; khác đối tượng đo
+Thị trường CA tập trung,Bốn nhà cấp lớn nhất chiếm 93–96% corpus,Cùng xu hướng
+CT cho phép tổ chức tìm chứng thư cấp sai cho mình,Pipeline tự động hóa việc tìm kiếm đó,Đồ án hiện thực hóa một cơ chế mà bài báo mô tả
+Một CA yếu ảnh hưởng toàn hệ thống,Rule 1 cảnh báo khi CA ngoài danh sách cấp chứng thư cho tổ chức,Biện pháp phát hiện ở phía tổ chức
+"Không có số đo throughput, time-to-detect",6.682 entry/giây; trung vị 107 giây,"Bổ sung, không có số đối chiếu"

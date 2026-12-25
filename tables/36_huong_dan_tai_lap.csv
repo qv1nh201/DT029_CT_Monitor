@@ -1,0 +1,10 @@
+﻿Bước,Lệnh,Kết quả
+Cài đặt,pip install -r requirements-lock.txt,Môi trường đúng phiên bản
+Tải danh sách log,python src/ingest_dataset.py,"data/log_list.json, data/manifest.json"
+Kiểm thử,python -m pytest tests,74 ca kiểm thử
+Chạy trực tiếp,python src/main_pipeline.py --live --duration 60,"Cảnh báo, data/ct_monitoring.db"
+Thu dữ liệu phát triển,python src/evaluate_precision.py --collect 20000,data/eval_corpus.jsonl
+Thí nghiệm,python src/run_experiments.py,"data/experiment_results.json, runs/"
+Hiệu năng,python src/benchmark.py,"data/benchmark_results.json, runs/"
+Thị phần CA,python src/reproduce_paper.py,data/paper_reproduction.json
+Đóng gói,python scripts/make_submission.py,File zip trong dist/

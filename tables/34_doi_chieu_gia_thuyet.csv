@@ -1,0 +1,4 @@
+﻿Tiêu chí,Kết quả,Đánh giá
+Precision trên 90%,"99,4%, cận dưới của khoảng tin cậy là 98,6%; thấp nhất theo tên miền mục tiêu là 98,1%","Đạt trên tập test, trong các giới hạn ở mục 6"
+Hàng trăm chứng thư mỗi giây,6.682 entry/giây cho parse và phát hiện; SQLite không phải nút cổ chai,Đạt
+Tốt hơn baseline (tiêu chí bổ sung sau),"McNemar p < 0,001 so với cả ba baseline; cải thiện so với B1 ở cả ba tên miền mục tiêu. Phần hơn đến từ Recall, Precision không cao hơn B2","Đạt trên tập này, với lưu ý ở mục 4.1"

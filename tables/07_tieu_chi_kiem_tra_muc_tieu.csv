@@ -1,0 +1,5 @@
+﻿Mục tiêu,Tiêu chí,Kết quả
+1,"Pipeline chạy liên tục trên log thật, có checkpoint, khử trùng và cảnh báo vào SQLite","Mục 3.3, 4.6, 4.7"
+1,"Throughput đạt hàng trăm chứng thư mỗi giây trên máy thông thường (giả thuyết, mục 2.1)",Mục 4.5
+2,"Precision trên 90% trên tập test (giả thuyết, mục 2.1)","Mục 4.1, 5.1"
+2,"Bản cải tiến tốt hơn baseline với p < 0,05 (tiêu chí bổ sung sau, xem mục 2.1)","Mục 4.1, 5.1"

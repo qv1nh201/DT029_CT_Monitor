@@ -1,0 +1,8 @@
+﻿Nguồn,Đơn vị quản lý,Nội dung,Cách truy cập,Tình trạng,Đồ án dùng
+Google CT log list v3 [4],Google (Chrome),"Danh sách log được Chrome chấp nhận, trạng thái từng log",File JSON công khai,"Cập nhật liên tục; lúc kiểm tra là phiên bản 99.1, gồm 11 nhà vận hành, 26 log RFC 6962 và 63 tiled log","Có, phiên bản 96.4 (tải 09/11/2026)"
+Apple CT log list,Apple,"Danh sách log cho các nền tảng Apple, gồm cả log đã ngừng",File JSON công khai,"Lúc kiểm tra là phiên bản 525, liệt kê 17 nhà vận hành, 135 log RFC 6962 và 37 tiled log",Không: đề chỉ định danh sách của Google
+Các CT log theo RFC 6962 [2],Nhà vận hành log,Toàn bộ chứng thư đã ghi,"API get-sth, get-entries",Đang hoạt động,"Có, là nguồn dữ liệu chính"
+Tiled log (Static CT API),Nhà vận hành log,"Như trên, xuất dưới dạng file tĩnh",Đặc tả tại c2sp.org/static-ct-api,Ngày càng nhiều log chuyển sang,Không: giới hạn của đồ án (mục 6)
+crt.sh,Sectigo,Chứng thư đã thu thập từ các log,"Giao diện web, cơ sở dữ liệu truy vấn công khai",Đang hoạt động,"Không: là monitor bên thứ ba, có thể trả thiếu [9]"
+Cert Spotter,SSLMate,Tra cứu và theo dõi chứng thư theo tên miền,API,Đang hoạt động,Không: dịch vụ bên thứ ba
+Censys,Censys,Kho chứng thư từ quét Internet và CT,Cần tài khoản,Không kiểm tra được khi không đăng nhập,Không: cần tài khoản; [8] và Roberts và cộng sự (2019) dùng nguồn này

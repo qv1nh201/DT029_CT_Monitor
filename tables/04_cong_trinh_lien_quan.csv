@@ -1,0 +1,14 @@
+﻿Công trình,"Năm, nơi đăng",Dữ liệu,Đóng góp chính,Liên hệ với đồ án
+Laurie,"2014, Commun. ACM",Không,Ý tưởng và thiết kế CT,Nền tảng của pipeline
+Kumar và cộng sự [8],"2018, IEEE S&P",240 triệu chứng thư (Censys),"ZLint, tỷ lệ cấp nhầm theo CA",Rule 3 kiểm tra một quy định của Baseline Requirements
+Scheitle và cộng sự [7],"2018, ACM IMC","CT log, honeypot","Tăng trưởng CT, rò rỉ tên miền qua CT",Ràng buộc đạo đức của đồ án
+Li và cộng sự [9],"2019, ACM CCS","88 log, 5 monitor",Monitor bên thứ ba trả thiếu chứng thư,Lý do đồ án tự đọc log thay vì dùng dịch vụ tra cứu
+Stark và cộng sự,"2019, IEEE S&P",Số đo từ Chrome,Mức triển khai và tỷ lệ lỗi của CT,Bối cảnh
+Roberts và cộng sự,"2019, ACM CCS","Chứng thư trong Censys, khảo sát người dùng","Kiểu ""target embedding"", chứng thư mạo danh","Kỹ thuật ""giấu trong subdomain"" của Rule 4"
+Kintis và cộng sự,"2017, ACM CCS",468 tỷ bản ghi DNS,Đo combosquatting,"Kỹ thuật ""ghép thương hiệu"" của Rule 4"
+Quinkert và cộng sự,"2019, IEEE CNS",Tên miền IDN,Đo tên miền homograph,Kỹ thuật homoglyph và punycode của Rule 4
+"Stark, DeBlasio, O'Brien","2021, IEEE S&P Magazine",Không,Tổng quan CT trong Chrome,Bối cảnh
+Drichel và cộng sự [10],"2021, ARES",CT log,Pipeline phân loại lừa đảo trên CT,Gần nhất về kiến trúc pipeline
+AlSabah và cộng sự,"2022, RAID","CT log, passive DNS",Dự đoán tên miền lừa đảo trước khi có nội dung,"Phát hiện sớm, đo Precision và Recall"
+Pletinckx và cộng sự,"2023, IEEE EuroS&P",Honeypot 200 ngày,CT bị dùng để trinh sát mục tiêu,Ràng buộc đạo đức của đồ án
+Sun và cộng sự,"2024, NDSS","8,26 triệu chứng thư",Kiểm tra chéo các monitor,Hướng phát triển: kiểm tra độ đầy đủ

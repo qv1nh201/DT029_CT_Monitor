@@ -1,0 +1,5 @@
+﻿Chiều,Giá trị
+Lần chạy,"3, mỗi lần dùng một seed (29, 101, 2026) và một corpus test riêng"
+Tên miền mục tiêu,"vinhcompany.com.vn, thanhdatlogistics.com.vn, hoanganhtravel.vn"
+Biến thể,"Ba baseline (B1, B2, B3), bản cải tiến, và 6 biến thể ablation (mỗi biến thể tắt một kỹ thuật của Rule 4)"
+Chế độ tính,Tất cả cảnh báo; chỉ cảnh báo mức HIGH và CRITICAL

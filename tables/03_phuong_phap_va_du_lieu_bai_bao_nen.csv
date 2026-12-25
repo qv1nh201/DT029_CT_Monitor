@@ -1,0 +1,7 @@
+﻿Thành phần,Nội dung trong bài báo
+Biên bản họp,"369 biên bản của CA/Browser Forum, các cuộc họp từ 24/01/2013 đến 28/07/2022"
+Biểu quyết,"209 ballot từ 01/2014 đến 07/2023, trong đó 186 đạt quorum và 167 được thông qua"
+Mẫu website,"1 triệu URL lấy ngẫu nhiên từ Common Crawl tháng 01/2023; 487.476 URL (48,7%) trả về dữ liệu chứng thư; thời gian chờ tải trang 10 giây"
+Kho tin cậy,"Dữ liệu Trust Stores Observatory lấy ngày 30/07/2023, dùng để đếm CA gốc trong kho tin cậy của các trình duyệt"
+Metric,"Hành vi biểu quyết, mức tăng mã hóa HTTPS, mức hội tụ và kích thước kho tin cậy, tỷ lệ cấp sai, thị phần CA"
+Kết quả tiêu biểu,Let's Encrypt chiếm 62% chứng thư trong mẫu (một mục khác của bài ghi 61%)

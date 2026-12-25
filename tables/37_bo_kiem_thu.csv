@@ -1,0 +1,11 @@
+﻿Nhóm,Nội dung,Loại
+Tên miền nhái,"24 ca theo từng kỹ thuật, gồm cả tên miền không liên quan, địa chỉ IP, punycode hỏng","Đơn vị, ca lỗi"
+Danh sách CA,"9 ca, gồm issuer giả mạo trong CN, OU và chuỗi con","Đơn vị, ca tấn công"
+Thời hạn,7 ca giá trị biên và dữ liệu sai kiểu; 7 ca theo ngày cấp,"Đơn vị, ca lỗi"
+Chính sách SAN,6 ca định dạng và 1 ca subdomain chưa đăng ký,Đơn vị
+"Gộp cảnh báo, chuẩn hóa, thương hiệu ngắn, danh sách cho phép, ablation",7 ca,Đơn vị
+Parse entry,3 ca với chứng thư và precertificate tự ký; 5 entry hỏng,"Đơn vị, ca lỗi"
+Chọn log,Lọc theo trạng thái và khoảng thời gian,Đơn vị
+Luồng đọc,"Khử trùng, bỏ qua entry hỏng, ghi checkpoint",Tích hợp
+SQLite,"Lưu cảnh báo, không lưu trùng",Tích hợp
+Baseline,B1 giữ đúng các điểm yếu đã mô tả; B2 và B3 bắt đúng nhóm kỹ thuật dự kiến,Đơn vị

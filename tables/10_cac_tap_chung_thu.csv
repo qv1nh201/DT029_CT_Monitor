@@ -1,0 +1,5 @@
+﻿Corpus,Vai trò,Số chứng thư,SAN duy nhất,SAN còn lại sau khi loại trùng chéo
+eval_corpus.jsonl,Phát triển,20,25.146,Không áp dụng
+test_corpus_1.jsonl,Test,15,20.199,15.997
+test_corpus_2.jsonl,Test,15,19.859,18.837
+test_corpus_3.jsonl,Test,15,18.694,4.762

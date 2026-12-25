@@ -1,0 +1,38 @@
+﻿Thứ tự xuất,Vị trí trong Word,Nội dung,Chú thích gốc,Tệp CSV
+1,BẢNG KẾ HOẠCH,Kế hoạch thực hiện,,01_ke_hoach_thuc_hien.csv
+2,1.3.1. Chứng thư số và WebPKI,Các trường của chứng thư X509,,02_cac_truong_cua_chung_thu_x509.csv
+3,"1.4.2. Phương pháp, dữ liệu và metric của bài báo",Phương pháp và dữ liệu bài báo nền,,03_phuong_phap_va_du_lieu_bai_bao_nen.csv
+4,1.5. Khảo sát công trình liên quan,Công trình liên quan,Bảng 1. Tổng hợp các công trình đã khảo sát,04_cong_trinh_lien_quan.csv
+5,1.6. Khảo sát nguồn dữ liệu Certificate Transparency,Nguồn dữ liệu CT,Bảng 2. Các nguồn dữ liệu CT công khai (kiểm tra ngày 05/12/2026),05_nguon_du_lieu_ct.csv
+6,1.7. Khoảng trống nghiên cứu,Khoảng trống nghiên cứu,Bảng 3. Các khoảng trống và mức độ đồ án giải quyết,06_khoang_trong_nghien_cuu.csv
+7,2.2. Mục tiêu của đồ án,Tiêu chí kiểm tra mục tiêu,Bảng 4. Tiêu chí kiểm tra từng mục tiêu,07_tieu_chi_kiem_tra_muc_tieu.csv
+8,2.4. Phạm vi tái lập,Phạm vi tái lập,,08_pham_vi_tai_lap.csv
+9,3.1.1. Google Certificate Transparency log list,Danh sách CT Log,,09_danh_sach_ct_log.csv
+10,3.1.2. Corpus chứng thư,Các tập chứng thư,,10_cac_tap_chung_thu.csv
+11,3.1.3. Khám phá dữ liệu,Đặc trưng dữ liệu,,11_dac_trung_du_lieu.csv
+12,3.2. Mô hình đe dọa,Mô hình đe dọa,,12_mo_hinh_de_doa.csv
+13,3.3.1. Kiến trúc tổng thể,Thành phần hệ thống,,13_thanh_phan_he_thong.csv
+14,3.3.4. Baseline,Baseline B1,,14_baseline_b1.csv
+15,3.3.5. Bản cải tiến,Kỹ thuật phát hiện tên miền nhái,,15_ky_thuat_phat_hien_ten_mien_nhai.csv
+16,3.4.1. Môi trường,Môi trường thực nghiệm,,16_moi_truong_thuc_nghiem.csv
+17,3.4.3. Ma trận thí nghiệm,Ma trận thí nghiệm,,17_ma_tran_thi_nghiem.csv
+18,4.1. Precision của cảnh báo: ba baseline so với bản cải tiến,Precision và Recall,,18_precision_va_recall.csv
+19,4.1. Precision của cảnh báo: ba baseline so với bản cải tiến,Kiểm định McNemar,,19_kiem_dinh_mcnemar.csv
+20,4.1. Precision của cảnh báo: ba baseline so với bản cải tiến,Bootstrap ghép cặp,,20_bootstrap_ghep_cap.csv
+21,4.1. Precision của cảnh báo: ba baseline so với bản cải tiến,Recall theo kỹ thuật,,21_recall_theo_ky_thuat.csv
+22,4.2. Kết quả theo tên miền mục tiêu,Kết quả theo tên miền,,22_ket_qua_theo_ten_mien.csv
+23,4.3. Ablation,Ablation,,23_ablation.csv
+24,4.4. Luật về CA và thời hạn,Kiểm tra CA và thời hạn,,24_kiem_tra_ca_va_thoi_han.csv
+25,4.5. Throughput,Throughput,,25_throughput.csv
+26,4.6. Time-to-detect,Time to detect,,26_time_to_detect.csv
+27,4.6. Time-to-detect,Độ trễ theo log,,27_do_tre_theo_log.csv
+28,4.7. Chi phí tính toán và triển khai,Chi phí tài nguyên,,28_chi_phi_tai_nguyen.csv
+29,4.8. Độ ổn định,Độ ổn định,,29_do_on_dinh.csv
+30,4.9. Tái lập có chọn lọc: thị phần CA,Thị phần CA,,30_thi_phan_ca.csv
+31,4.10.1. Cảnh báo giả của bản cải tiến,Cảnh báo giả,,31_canh_bao_gia.csv
+32,4.10.2. Bỏ lọt ở mức HIGH và CRITICAL,Bỏ lọt ở mức HIGH và CRITICAL,,32_bo_lot_o_muc_high_va_critical.csv
+33,4.10.3. Lỗi của baseline,Lỗi của baseline,,33_loi_cua_baseline.csv
+34,5.1. Đối chiếu với giả thuyết,Đối chiếu giả thuyết,,34_doi_chieu_gia_thuyet.csv
+35,5.2. Ánh xạ với bài báo,Ánh xạ với bài báo,,35_anh_xa_voi_bai_bao.csv
+36,PHỤ LỤC A: HƯỚNG DẪN TÁI LẬP,Hướng dẫn tái lập,,36_huong_dan_tai_lap.csv
+37,PHỤ LỤC B: BỘ KIỂM THỬ,Bộ kiểm thử,,37_bo_kiem_thu.csv

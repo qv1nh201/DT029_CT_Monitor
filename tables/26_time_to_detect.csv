@@ -1,0 +1,5 @@
+﻿Chỉ số,Lần 1,Lần 2,Lần 3,Trung bình ± độ lệch chuẩn
+Số chứng thư duy nhất,8229,10955,10550,
+"Time-to-detect, trung vị (giây)","93,1","110,0","118,2",107 ± 13
+"Time-to-detect, p95 (giây)","238,4","285,1","286,3",270 ± 27
+"Từ lúc tải về đến lúc có kết luận, trung vị (ms)","11,5","13,8","15,3","13,5 ± 1,9"

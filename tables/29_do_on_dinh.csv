@@ -1,0 +1,6 @@
+﻿Chỉ số,Trung bình ± độ lệch chuẩn,Nguồn dao động chính
+Precision của bản cải tiến (9 giá trị),"99,2 ± 1,0%",Khác biệt giữa các tên miền mục tiêu; gần như không đổi giữa các lần chạy
+Precision của baseline (9 giá trị),"92,1 ± 4,8%",Khác biệt giữa các tên miền mục tiêu
+"Recall của bản cải tiến, chỉ HIGH và CRITICAL (9 giá trị)","72,6 ± 2,1%",Việc lấy mẫu theo seed
+Parse + phát hiện,6.682 ± 58 entry/giây,Nhiễu của máy
+"Time-to-detect, trung vị",107 ± 13 giây,Tình trạng của các log tại thời điểm đo

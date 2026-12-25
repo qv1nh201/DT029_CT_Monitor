@@ -1,0 +1,6 @@
+﻿Bước,Trung bình ± độ lệch chuẩn (3 lần chạy)
+Parse X.509,14.016 ± 104 entry/giây
+"Baseline, riêng bước phát hiện",452.192 ± 23.213 chứng thư/giây
+"Bản cải tiến, riêng bước phát hiện",18.056 ± 828 chứng thư/giây
+Parse + bản cải tiến,6.682 ± 58 entry/giây
+"Ghi SQLite, trường hợp xấu nhất (lưu mọi chứng thư)",10.347 ± 399 chứng thư/giây

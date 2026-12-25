@@ -1,0 +1,14 @@
+﻿Mã,Nhóm,Khoảng trống,Đồ án giải quyết,Ở đâu
+V1,Vận hành,Chưa có quy trình tự giám sát cho một tổ chức,Có,"Mục 3.3, phụ lục A"
+V2,Vận hành,Monitor bên thứ ba trả thiếu; chi phí tự làm chưa được đo lại,"Có, ở quy mô 9 log",Mục 4.7
+V3,Vận hành,Chỉ có dữ liệu tĩnh,Có,"Mục 3.3.2, 4.6"
+V4,Vận hành,Chưa phân biệt bất thường với thay đổi hợp lệ,"Một phần: có mức cảnh báo và phân tích cảnh báo giả, chưa có quy trình phản hồi","Mục 3.3.5, 4.10.1"
+K1,Kiến trúc,Chưa có luật đối chiếu chứng thư với tổ chức sở hữu,Có,"Rule 1, 2 (mục 3.3.5)"
+K2,Kiến trúc,Phát hiện bằng học máy khó giải thích,"Có: luật giải thích được, không so sánh với học máy",Mục 3.3.5
+K3,Kiến trúc,Các kiểu tên miền nhái chưa được gộp,Có,"Rule 4, mục 4.3"
+K4,Kiến trúc,Ngưỡng thời hạn cố định,Có,"Rule 3, mục 3.1.3"
+K5,Kiến trúc,Chưa đọc được tiled log,Không,Mục 6
+Đ1,Đánh giá,"Chưa đo throughput, time-to-detect",Có,"Mục 4.5, 4.6"
+Đ2,Đánh giá,Chưa có so sánh có kiểm định thống kê,"Có, với ba baseline","Mục 4.1, 3.4.4"
+Đ3,Đánh giá,Không có tập có nhãn công khai,"Một phần: xây bộ CTMon-VN-2026 với 934 mẫu sinh theo 17 kỹ thuật, chưa có mẫu phishing thật","Mục 3.1.2, 3.4.2, 6"
+Đ4,Đánh giá,Rò rỉ khi chỉnh luật,"Có: tách dev/test, khóa ngưỡng trước khi chạy test",Mục 3.1.4

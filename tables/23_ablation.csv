@@ -1,0 +1,8 @@
+﻿Kỹ thuật bị tắt,Precision,"Recall, tất cả cảnh báo","Recall, chỉ HIGH và CRITICAL"
+Không tắt,"99,4%",100%,"63,6%"
+Đổi hậu tố,"99,4%",100%,"63,6%"
+Homoglyph,"99,4%",100%,"63,6%"
+Ghép thương hiệu,"99,2%","81,6%","43,4%"
+Giấu trong subdomain,"99,3%","95,5%","59,1%"
+Lỗi gõ phổ biến,"99,4%",100%,"40,8%"
+Tương đồng chuỗi,"99,8%","63,6%","63,6%"

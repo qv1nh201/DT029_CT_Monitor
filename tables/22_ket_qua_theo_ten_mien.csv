@@ -1,0 +1,4 @@
+﻿Tên miền mục tiêu,Baseline: Precision / Recall,Cải tiến: Precision / Recall,Cảnh báo giả của bản cải tiến
+vinhcompany.com.vn,"88,0% / 78,9%","98,1% / 100%",5
+thanhdatlogistics.com.vn,"94,7% / 92,8%","99,7% / 100%",1
+hoanganhtravel.vn,"97,7% / 82,6%",100% / 100%,0

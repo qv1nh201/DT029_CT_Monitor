@@ -1,0 +1,3 @@
+﻿Luật,Ca thử,Baseline,Cải tiến
+CA ngoài danh sách cho phép,"42 issuer phải cảnh báo, gồm tên CA thật lấy từ corpus test và 7 issuer giả mạo; 15 issuer hợp lệ","Phát hiện 37/42, không báo sai","Phát hiện 42/42, không báo sai"
+Thời hạn vượt quy định,"10 giá trị quanh ngưỡng, 4 giá trị phải cảnh báo",Phát hiện 1/4,Phát hiện 4/4

@@ -1,0 +1,7 @@
+﻿Tác nhân,Hành vi,Luật tương ứng,Ngoài phạm vi
+CA bị xâm nhập hoặc sai quy trình,Cấp chứng thư cho tên miền của tổ chức,Rule 1,Chứng thư giả mang đúng tên một CA trong danh sách cho phép
+Quản trị nội bộ cấu hình sai,"SAN sai định dạng, subdomain chưa đăng ký",Rule 2,Lỗi cấu hình không thể hiện trong SAN
+CA vi phạm chính sách thời hạn,Cấp chứng thư dài hơn mức cho phép,Rule 3,Không có
+Kẻ lừa đảo,Đăng ký tên miền gần giống và xin chứng thư,Rule 4,Tên miền không liên quan đến thương hiệu
+CT Log lỗi hoặc độc hại,Trả dữ liệu sai định dạng,"Parse phòng thủ, bỏ qua entry lỗi",Log che giấu entry
+Chứng thư không vào log,Dùng trong mạng riêng,Không có,CT chỉ thấy chứng thư đã ghi log

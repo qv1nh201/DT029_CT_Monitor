@@ -1,0 +1,7 @@
+﻿Thứ tự,Kỹ thuật,Cách phát hiện,Mức
+1,Đổi hậu tố,"Nhãn trùng thương hiệu, khác hậu tố (vinhcompany.com)",CRITICAL
+2,Homoglyph,"Hai nhãn trùng nhau sau khi quy về ""dạng nhìn"": ký tự Cyrillic và Hy Lạp, 0→o, 1→l, rn→m, bỏ dấu và gạch nối",CRITICAL
+3,Ghép thương hiệu,Thương hiệu xuất hiện như một token hoặc chuỗi con của nhãn (vinhcompany-login),CRITICAL
+4,Giấu trong subdomain,Thương hiệu xuất hiện trong phần subdomain (vinhcompany.com.vn.evil.io),CRITICAL
+5,Lỗi gõ phổ biến,"Thiếu một ký tự, lặp ký tự, đảo hai ký tự liền kề, hoặc gõ nhầm phím bên cạnh",HIGH
+6,Tương đồng chuỗi,"Levenshtein.ratio của hai nhãn đạt từ 0,85",MEDIUM

@@ -1,0 +1,7 @@
+﻿Chỉ số,Phát triển,Test 1,Test 2,Test 3
+Chứng thư không có SAN dạng DNS,1.534,994,849,1.081
+Số SAN mỗi chứng thư (trung vị / lớn nhất),1 / 100,1 / 100,1 / 100,1 / 100
+Tỷ lệ SAN wildcard,"9,4%","13,0%","12,3%","9,4%"
+Tỷ lệ SAN là tên miền quốc tế hóa (IDN),"0,03%","0,06%","0,04%","0,05%"
+"Thời hạn (trung vị / p95 / lớn nhất, ngày)",7 / 91 / 398,7 / 91 / 398,7 / 91 / 398,7 / 91 / 398
+Chứng thư trên 200 ngày,100,51,64,58
