@@ -1,7 +1,9 @@
 # DT029 • Theo dõi Certificate Transparency để phát hiện cấp nhầm chứng thư
 
 Đồ án cuối kỳ môn **An toàn và bảo mật hệ thống thông tin**  
-Trần Hồ Quang Vinh · Khoa Công nghệ thông tin · Trường Đại học Tài nguyên và Môi trường TP.HCM
+Trần Hồ Quang Vinh 
+11_DH_CNPM1
+1150080082
 
 Chương trình đọc nhật ký Certificate Transparency (CT) qua API RFC 6962, lọc chứng thư liên quan đến tên miền của một tổ chức giả lập và lưu cảnh báo vào SQLite. Người dùng có thể nhập dữ liệu mẫu để kiểm tra từng luật hoặc theo dõi các bản ghi mới trên CT Log.
 
